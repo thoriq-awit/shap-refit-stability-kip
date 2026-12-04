@@ -1,5 +1,7 @@
 # SHAP refit stability against a label-permutation null (KIP Kuliah selection)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24805970.svg)](https://doi.org/10.5281/zenodo.24805970)
+
 Analysis scripts, frozen protocol files, and aggregate results for the manuscript
 "Measuring SHAP explanation stability against a label-permutation null in scholarship selection".
 
