@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Code and aggregate results for: Measuring SHAP Explanation Stability against a Label-Permutation Null in Scholarship Selection"
+type: software
+license: MIT
+repository-code: "https://github.com/thoriq-awit/shap-refit-stability-kip"
+authors:
+  - family-names: Thoriq
+    given-names: Muhammad
+    affiliation: "Universiti Sains Islam Malaysia; Universitas Adzkia"
+    orcid: "https://orcid.org/0009-0002-7592-0525"
+  - family-names: Ali Pitchay
+    given-names: Sakinah
+    affiliation: "Universiti Sains Islam Malaysia"
+  - family-names: Ridzuan
+    given-names: Farida
+    affiliation: "Universiti Sains Islam Malaysia"
+keywords:
+  - explanation stability
+  - SHAP
+  - scholarship selection
+  - label permutation

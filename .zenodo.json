@@ -1,0 +1,12 @@
+{
+  "title": "Code and aggregate results for: Measuring SHAP Explanation Stability against a Label-Permutation Null in Scholarship Selection",
+  "description": "Frozen analysis scripts (with SHA-256 hashes), protocol documents and aggregate result files for a study that measures the refit stability of SHAP explanations for models of KIP Kuliah scholarship award decisions and reads each measurement against a label-permutation null, with a semi-synthetic positive control and a public comparator (UCI Predict Students' Dropout and Academic Success). The institutional applicant records contain personal data and are not included.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Thoriq, Muhammad", "affiliation": "Universiti Sains Islam Malaysia; Universitas Adzkia", "orcid": "0009-0002-7592-0525"},
+    {"name": "Ali Pitchay, Sakinah", "affiliation": "Universiti Sains Islam Malaysia"},
+    {"name": "Ridzuan, Farida", "affiliation": "Universiti Sains Islam Malaysia"}
+  ],
+  "keywords": ["explanation stability", "SHAP", "scholarship selection", "label permutation", "explainable machine learning"]
+}
